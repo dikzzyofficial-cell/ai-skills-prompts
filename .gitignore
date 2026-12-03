@@ -1,0 +1,31 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Dependencies & Build Artifacts
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# Secrets & Local State
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+token.json
+service-account.json
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
